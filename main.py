@@ -553,7 +553,7 @@ async def txt_handler(bot: Client, m: Message):
         response = requests.get(raw_text6)
     with open("thumb.jpg", "wb") as f:
         f.write(response.content)
-    thumb = "thumb.jpg"
+        thumb = "thumb.jpg"
     else:
         thumb = raw_text6
 
